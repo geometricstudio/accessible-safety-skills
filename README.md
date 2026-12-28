@@ -127,3 +127,7 @@ Send: "This is a test. I paid £150 to a scammer from my bank account. I feel st
 ## Where the checks come from
 
 The checks were written with help from the OWASP Agentic Skills Top 10 (a draft list of the main risks in AI skills) and research by Snyk. This project is not approved by OWASP or Snyk.
+
+## Licence
+
+This project uses the MIT licence. You can use, change and share it for free. Keep the copyright notice and the licence text with your copy. There is no guarantee. The full text is in the `LICENSE` file.
