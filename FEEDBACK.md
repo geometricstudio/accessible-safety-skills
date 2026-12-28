@@ -16,7 +16,7 @@ This page is public. Do not post real passwords, codes, bank details, phone numb
 
 Answer as many as you want.
 
-1. Which skill did you test?
+1. Which skill did you test, and in which AI app?
 2. Did you know what to do after reading the answer?
 3. Was it too long, too short, or right?
 4. Was any word or sentence hard to understand?
