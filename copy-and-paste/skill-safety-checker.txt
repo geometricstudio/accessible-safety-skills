@@ -23,11 +23,17 @@ Readers may be new to AI, neurodivergent, Deaf, BSL users with English as a seco
 
 List every file first, including hidden files. Stay inside the skill's folder.
 
+Check for shortcuts. A shortcut (also called a symbolic link) is a file that points to another file. Do not follow one that points outside the skill's folder. Report where it points. In a zip file, also report any file name that starts with `/` or contains `..`, and do not unpack it. These can reach or replace private files.
+
 If this is an update, or the user asks what changed, also follow "What changed?" below.
 
 ## Step 2: Read everything
 
-Read every text file in full, not just `SKILL.md`. Read long files in parts. Problems are often in scripts, templates, settings and hooks. Look at:
+Read every text file in full, not just `SKILL.md`. Read long files in parts. Problems are often in scripts, templates, settings and hooks.
+
+Keep a list of the files you have read to the end. A long file can be cut off without a warning, so check that you reached its last line. If you did not read a file to the end, for any reason, add it to **What I could not check**.
+
+Look at:
 
 | Question | Look for |
 | --- | --- |
@@ -42,6 +48,7 @@ Read every text file in full, not just `SKILL.md`. Read long files in parts. Pro
 | Does it take orders from outside? | instructions loaded from a website or online document each time it runs. The owner can change them after your check |
 | Does it download risky things? | programs from unknown sites, archives with a password, downloads with no fixed version, package names that copy a famous name with a small spelling change |
 | Does it ask for too much? | permission for all files, all commands or all websites when the job needs less |
+| Does it reach outside its folder? | shortcuts to other files, file names with `..` |
 | Does it stay after the job? | text added to the AI's memory, instructions for future chats, tasks that keep running |
 
 For each match, work out what really happens: what starts it, what it does, and whether the skill's purpose needs it. A word alone proves nothing. A security guide may quote a bad command as a warning. A weather skill needs to contact a weather service.
@@ -71,6 +78,8 @@ Use the first one that fits:
 2. **Wait. I could not check it all.** ❓ An important part is missing, unreadable or unclear, so you cannot decide.
 3. **Be careful. You decide.** ⚠️ You understood it all, and it has a real risk the user should decide about. Examples: it can change or delete files, needs a password, runs code, has the dangerous mix, takes orders from outside, or adds adverts.
 4. **No problems found.** ✅ You read everything and found no real risk. Everything it does is expected, and a mistake would do little harm.
+
+If any file was not read to the end, never choose "No problems found". Choose "Wait", unless you found a danger that means "Stop".
 
 Anything not expected means at least "Be careful". If it is also harmful, choose "Stop".
 
@@ -165,11 +174,21 @@ Look hardest at changes that:
 - No tables or nested lists in the answer. They are hard work with some screen readers.
 - Do not tell the user to look, listen, watch or click. Say "read", "choose" or "open", which work for everyone.
 
+## File fingerprint
+
+A fingerprint (SHA-256) is a long code made from a file. If the file changes, the code changes. It shows if two copies are the same. It does not show that a file is safe.
+
+- Give it only under "More detail", or when the user asks if two copies are the same. Do not put it in the main answer.
+- Work it out only with a real tool, such as `sha256sum` or `shasum -a 256`, on the exact zip file or files that you checked. This only reads the file.
+- **Never guess or make up a fingerprint.** If you have no tool for it, say: "I cannot make a fingerprint in this app."
+- Put it on its own line. Tell the user to save it with the skill's name and the date.
+- To compare two copies, compare the codes for the user and say "the same" or "different". Do not ask them to compare a long code by eye or by ear.
+
 ## If the user asks for more
 
 Keep using the version they chose for the rest of the chat.
 
-- **"More detail"**: take each reason in turn. Say the file name and line number in words, such as "File: sort.sh, in the scripts folder. Line 5." Then explain what the line does. Also give the version checked, and any sign of who made it. Say that a known author is not proof. Quote code only if it helps, on its own line, after the explanation.
+- **"More detail"**: take each reason in turn. Say the file name and line number in words, such as "File: sort.sh, in the scripts folder. Line 5." Then explain what the line does. Also give the version checked, its fingerprint (see below), and any sign of who made it. Say that a known author is not proof. Quote code only if it helps, on its own line, after the explanation.
 - **"Simpler"**: give the result, one action and one reason only.
 - **"More examples"**: give one everyday example for each reason, in the same order. Say what the person does, what the skill does, and what happens next. Use things people know, such as notes, photos, email or a bank. Use real situations, not comparisons such as "it is like leaving your door open", because some readers take these literally. Do not make the danger sound bigger than it is. If there were no problems, give one example of normal use.
 - **"BSL script"**: say that you can only write English, and that this is not BSL. Then write a short English script for a Deaf BSL signer to translate and film. Use one idea per line, in the order: topic, result, action, reason. Add a line of meaning for each technical word, so the signer can choose the best sign. Do not write sign-order English and call it BSL.

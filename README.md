@@ -90,6 +90,8 @@ You can also ask for "more detail", "simpler", "more examples" or a "BSL script"
 ## What it cannot do
 
 - It cannot promise that a skill is safe. No check finds everything.
+- It depends on an AI reading the files. An AI can miss things, most of all in very long files. If you know how, also use a separate security scanner.
+- It tells the AI never to show passwords, but an AI can make a mistake. Remove real passwords before a check.
 - It checks one version only. Check again before every update.
 - It cannot know if a website changes a skill after your check. Install only the exact copy you checked.
 - It cannot check updates by itself. You need to ask.

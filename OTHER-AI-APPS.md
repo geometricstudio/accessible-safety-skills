@@ -31,4 +31,5 @@ You need to do this again for each new chat. If the app says the text is too lon
 - The way to start a skill may be different. If typing `/` does not work, write the skill's name in your message.
 - Some apps cannot search the web. They cannot check that a bank's BSL service or a refund rule is still correct.
 - Some apps may give a long answer or forget the layout. If there is no "Result" line, the instructions may not be working.
+- Free and paid plans can be different. A free plan may use a different AI model, or remember less text in one chat. This matters most when you check a large skill. Check one skill in each new chat.
 - Every app has its own privacy rules. Hide private details in all of them.
