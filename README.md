@@ -2,7 +2,7 @@
 
 Free skills for AI apps that help people stay safe with AI skills and scams. They use plain English, and are made to work with screen readers. They aim to include blind people, Deaf BSL users, neurodivergent people and beginners.
 
-**This is a test version.** It has been tested mostly in Claude, with three tests in free Gemini. It needs feedback from more people. Read FEEDBACK.md to help.
+**This is a test version.** It has been tested mostly in Claude, with four tests in free Gemini. It needs feedback from more people. Read FEEDBACK.md to help.
 
 **If you have lost money or shared bank details, do not wait for these skills. Contact your bank now.** If someone is in danger in the UK, call 999, or use the 999 BSL app or 999bsl.co.uk.
 
