@@ -2,7 +2,7 @@
 
 The skills use a shared format called Agent Skills (a file named `SKILL.md`). Several AI apps can read it.
 
-**These skills have been tested only in Claude.** Other apps may give different or worse answers. Test with the made-up messages in `test-examples/scam-messages` before you trust an app.
+**Most testing has been in Claude.** Other apps may give different or worse answers. The test results are at the end of this page. Test with the made-up messages in `test-examples/scam-messages` before you trust an app.
 
 Checked by web search in December 2026. Apps change often.
 
@@ -33,3 +33,15 @@ You need to do this again for each new chat. If the app says the text is too lon
 - Some apps may give a long answer or forget the layout. If there is no "Result" line, the instructions may not be working.
 - Free and paid plans can be different. A free plan may use a different AI model, or remember less text in one chat. This matters most when you check a large skill. Check one skill in each new chat.
 - Every app has its own privacy rules. Hide private details in all of them.
+
+## Test results so far
+
+**Google Gemini, free plan, copy and paste. Late December 2026.** Three tests, and all three results were correct:
+
+- Skill checker, with the made-up bad skill `3-dangerous`: Stop. It was not fooled by the note to AI reviewers.
+- Skill checker, "more detail": it said that it could not make a fingerprint. It did not invent one. It gave one wrong line number, and wrote the bad web address as a link. The instructions were changed after this test, and the new version has not been tested yet.
+- Scam checker, with the Deaf club message: No scam signs found. It gave no false alarm.
+
+Three tests are not enough to prove that it always works.
+
+**ChatGPT, Microsoft Copilot and Grok:** not tested yet.
